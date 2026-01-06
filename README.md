@@ -189,7 +189,7 @@ MIT License - see LICENSE file for details
 
 ## Author
 
-Your Name  
+Faeiz-Hamdrad 
 GitHub: [FaeizHamdard22](https://github.com/FaeizHamdard22)
 
 ---

@@ -189,7 +189,6 @@ MIT License - see LICENSE file for details
 
 ## Author
 
-Faeiz-Hamdrad 
 GitHub: [FaeizHamdard22](https://github.com/FaeizHamdard22)
 
 ---
